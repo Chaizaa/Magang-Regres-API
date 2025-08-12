@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aplikasi CRUD Pengguna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Manajemen Pengguna</h1>
+
+    <div class="form-card">
+      <h2>Tambah / Edit Pengguna</h2>
+      <input type="hidden" id="userId">
+      <input type="text" id="nameInput" placeholder="Nama Pengguna">
+      <input type="text" id="jobInput" placeholder="Pekerjaan">
+      <button id="submitBtn">Tambah User</button>
+    </div>
+
+    <table id="user-table">
+      <thead>
+        <tr>
+          <th>Avatar</th>
+          <th>ID</th>
+          <th>Nama</th>
+          <th>Email</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="user-table-body">
+        </tbody>
+    </table>
+  </div>
+
+  <script src="CRUD.JS"></script>
+</body>
+</html>
